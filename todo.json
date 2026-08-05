@@ -1,0 +1,9 @@
+{
+  "tasks": [
+    {
+      "id": 1,
+      "title": "CLI Test A",
+      "done": true
+    }
+  ]
+}
